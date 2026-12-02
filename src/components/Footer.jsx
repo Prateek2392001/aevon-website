@@ -31,7 +31,7 @@ export default function Footer() {
         <div>
           <h3>Contact</h3>
           <a href="mailto:arjit@aevon.com">arjit@aevon.com</a>
-          <a href="tel:+919306158152">+91 9306158152 </a>
+          <a href="tel:+916387064222">+91 6387064222 </a>
           <span>Noida, Uttar Pradesh</span>
           <div className="socials">
             <a href="#" aria-label="Instagram">

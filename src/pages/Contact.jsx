@@ -61,7 +61,7 @@ export default function Contact() {
           </div>
           <div className="contact-detail">
             <span>Telephone</span>
-            <a href="tel:+442079460240">+91 9306158152</a>
+            <a href="tel:+442079460240">+91 6387064222</a>
           </div>
           <div className="contact-detail">
             <span>Flagship</span>
